@@ -1,3 +1,13 @@
+# === PROJECT SPECIFICS ===
+# Credentials & config
+credentials.txt
+config.txt
+
+# Output data
+*.csv
+*.xlsx
+# =========================
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
